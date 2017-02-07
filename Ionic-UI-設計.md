@@ -11,14 +11,14 @@ export class MyPage {
   constructor(public actionSheetCtrl: ActionSheetController) {
   }
 
-  presentActionSheet() {
-    let actionSheet = this.actionSheetCtrl.create({
-      title: 'Modify your album',
-      buttons: [
+  presentActionSheet() {//啟用快顯選單
+    let actionSheet = this.actionSheetCtrl.create({  //創建快顯選單物件
+      title: 'Modify your album',  //它的標題是甚麼?
+      buttons: [  //這個選單的選項按鈕
         {
-          text: 'Destructive',
-          role: 'destructive',
-          handler: () => {
+          text: 'Destructive',   //選項文字
+          role: 'destructive',   //ROLE
+          handler: () => {       //當按下選項的觸發
             console.log('Destructive clicked');
           }
         },{
@@ -52,11 +52,11 @@ export class MyPage {
   constructor(public alertCtrl: AlertController) {
   }
 
-  showAlert() {
-    let alert = this.alertCtrl.create({
-      title: 'New Friend!',
-      subTitle: 'Your friend, Obi wan Kenobi, just accepted your friend request!',
-      buttons: ['OK']
+  showAlert() {//觸發訊息盒
+    let alert = this.alertCtrl.create({//創建一個視窗
+      title: 'New Friend!',   //標題
+      subTitle: 'Your friend, Obi wan Kenobi, just accepted your friend request!',  //內容文字
+      buttons: ['OK']  //剩下的按鈕
     });
     alert.present();
   }
